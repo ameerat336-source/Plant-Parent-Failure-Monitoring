@@ -1,4 +1,4 @@
-# Plant Parent Reality Check System
+﻿# Houseplant Care Tracking Contracts
 
 ## Overview
 Blockchain-based smart contracts for tracking the brutal reality of houseplant care - from optimistic purchase to inevitable compost.
@@ -70,7 +70,7 @@ Every plant parent starts with hope and good intentions. Labels promise "easy ca
 
 **Block-Based Time Tracking:**
 - Uses Stacks blockchain height for timestamps
-- Converts blocks to days (144 blocks ≈ 1 day)
+- Converts blocks to days (144 blocks â‰ˆ 1 day)
 - Enables immutable historical records
 
 **User-Centric Access Control:**
@@ -91,7 +91,7 @@ Every plant parent starts with hope and good intentions. Labels promise "easy ca
 ## Testing & Validation
 
 ### Syntax Validation
-✅ Both contracts pass `clarinet check`
+âœ… Both contracts pass `clarinet check`
 - 12 acceptable warnings for input validation (standard Clarity patterns)
 - Zero errors in syntax or logic
 - All function signatures valid
@@ -199,3 +199,4 @@ MIT License
 ---
 
 **Note:** This system is designed for transparent documentation of plant care patterns. All data is public and immutable once recorded on the blockchain. Use responsibly and water your plants.
+
